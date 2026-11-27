@@ -1,0 +1,1 @@
+Este repositorio contiene la solución en C# con los 4 proyectos solicitados en el Anexo I (Array, Numero, String y Decimales) y sus menús interactivos.
